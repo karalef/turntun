@@ -1,0 +1,15 @@
+services:
+  app:
+    image: turntun/server
+    build:
+      context: ../../
+      dockerfile: deploy/server/Dockerfile
+    container_name: turntun_server
+    restart: unless-stopped
+
+    network_mode: host
+
+    volumes:
+      - ../../config.json:/app/config.json:ro
+
+    command: ["-config", "/app/config.json"]

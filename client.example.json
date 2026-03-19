@@ -1,0 +1,5 @@
+{
+    "listen": "127.0.0.1:56123",
+    "forward": "1.1.1.1:56123",
+    "vk": "https://vk.com/call/join/..."
+}
